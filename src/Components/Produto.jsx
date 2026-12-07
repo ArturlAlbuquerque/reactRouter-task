@@ -34,7 +34,9 @@ const Produto = () => {
       <Head title={produto.nome} description={`Ranek | ${produto.descricao}`} />
       <div>
         {produto.fotos.map((foto) => (
-          <img key={foto.src} src={foto.src} alt={foto.titulo} />
+          <div className={styles.imagemContainer} key={foto.src}>
+            <img src={foto.src} alt={foto.titulo} />
+          </div>
         ))}
       </div>
       <div>
